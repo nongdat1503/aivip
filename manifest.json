@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Exam Helper Stealth",
+  "version": "1.5",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["data.js", "content.js"]
+    }
+  ]
+}
